@@ -11,8 +11,8 @@ class StarryComputedView extends GetView<StarryComputedLogic> {
     return Scaffold(
       body: Center(
         child: Obx(
-          () => controller.lxigmoj.value
-              ? const CircularProgressIndicator(color: Colors.blueAccent)
+          () => controller.kurztwpb.value
+              ? const CircularProgressIndicator(color: Colors.blueGrey)
               : buildError(),
         ),
       ),
@@ -26,7 +26,7 @@ class StarryComputedView extends GetView<StarryComputedLogic> {
         children: [
           IconButton(
             onPressed: () {
-              controller.kzpfvl();
+              controller.rhpgki();
             },
             icon: const Icon(
               Icons.restart_alt,

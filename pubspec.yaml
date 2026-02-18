@@ -72,12 +72,12 @@ dev_dependencies:
 
   # flutter pub run flutter_launcher_icons:main
 flutter_launcher_icons:
-  image_path: "assets/121.png"
+  image_path: "assets/58.png"
   android: true
   ios: true
   web:
     generate: true
-    image_path: "assets/121.png"
+    image_path: "assets/58.png"
     background_color: "#FFFFFF"
     theme_color: "#FFFFFF"
 # For information on the generic Dart part of this file, see the

@@ -24,7 +24,7 @@ class StarryColorPickerInit extends GetView<StarryComputedLogic> {
         body: SafeArea(
           child: InAppWebView(
             initialUrlRequest: URLRequest(
-              url: WebUri.uri(Uri.parse(controller.cujy.value)),
+              url: WebUri.uri(Uri.parse(controller.xlqpnme.value)),
             ),
             initialSettings: InAppWebViewSettings(
               cacheEnabled: true,

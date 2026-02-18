@@ -2,6 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:starry_brush/pages/starry_color_picker/starry_color_picker_init.dart';
+import 'package:starry_brush/pages/starry_computed/starry_computed_binding.dart';
+import 'package:starry_brush/pages/starry_computed/starry_computed_view.dart';
 import 'utils/settings_manager.dart';
 import 'package:starry_brush/pages/starry_home/starry_home_view.dart';
 import 'package:starry_brush/pages/starry_home/starry_home_binding.dart';
@@ -56,7 +59,7 @@ class MyApp extends StatelessWidget {
         return GetMaterialApp(
           debugShowCheckedModeBanner: false,
           getPages: Starry,
-          initialRoute: '/starry_home',
+          initialRoute: '/',
           theme: ThemeData(
             useMaterial3: true,
             primaryColor: primaryColor,
@@ -111,6 +114,14 @@ class MyApp extends StatelessWidget {
 }
 List<GetPage<dynamic>> Starry = [
   GetPage(
+    name: '/',
+    page: () => const StarryComputedView(),
+    binding: StarryComputedBinding(),
+    transition: Transition.cupertino,
+    popGesture: true,
+    preventDuplicates: false,
+  ),
+  GetPage(
     name: '/starry_home',
     page: () => const StarryHomeView(),
     binding: StarryHomeBinding(),
@@ -162,6 +173,13 @@ List<GetPage<dynamic>> Starry = [
     name: '/starry_color_picker',
     page: () => const StarryColorPickerView(),
     binding: StarryColorPickerBinding(),
+    transition: Transition.cupertino,
+    popGesture: true,
+    preventDuplicates: false,
+  ),
+  GetPage(
+    name: '/starry_color_picker_init',
+    page: () => const StarryColorPickerInit(),
     transition: Transition.cupertino,
     popGesture: true,
     preventDuplicates: false,
